@@ -1,0 +1,84 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Build and package outputs
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+.netlify/
+
+# Framework caches
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+secrets.*
+credentials.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# Temporary and cache files
+tmp/
+temp/
+.tmp/
+.cache/
+*.tmp
+*.swp
+*.swo
+
+# Testing and coverage
+coverage/
+.nyc_output/
+.coverage
+htmlcov/
+.tox/
+
+# Supabase local CLI
+supabase/.branches/
+supabase/.temp/
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+
+# OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Database and Docker local artifacts
+*.sqlite
+*.sqlite3
+*.db
+.docker-data/
+volumes/
+
+# Project-local artifacts
+tsconfig.tsbuildinfo
